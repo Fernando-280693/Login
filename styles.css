@@ -1,0 +1,84 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+    color: #358d30;
+    
+ }
+
+body{
+    background-image: url(https://www.sydle.com/blog/assets/post/ged-o-que-e-e-como-funciona-5f58df091e43744c69b51502/GED.webp);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;  /* Evita que a imagem se repita */
+    
+}
+
+.content-scro {
+    height: 100vh;
+    display: flex;
+    align-items: center; /* Centraliza verticalmente */
+    justify-content: center; /* Centraliza horizontalmente */
+}
+
+.page-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    width: 20%;
+    border-radius: 30px;
+    background-color: rgba(247, 247, 247, 0.95);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+h1 {
+    font-weight: 350;
+    font-size: 50px;
+    line-height: 60px;
+    text-align: center;
+    margin: 10px 10px;
+   
+    }
+
+
+.flex-row {
+    margin-top: 10px;
+}
+
+.logo-stromdoc {
+    margin: 15px 0;
+    max-width: 100%;
+}
+
+
+.button-login {
+    border: none;
+    border-radius: 15px;
+    width: 250px;
+    height: 40px;
+    margin-top: 10px;}
+
+.button-login:hover {
+    background-color: #9acf98;}
+
+.input-login {
+    border: none;
+    border-radius: 15px;
+    width: 250px;
+    height: 40px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+    color: black;
+    font-weight: 500;
+    outline: none;
+}
+
+.form-login {
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    width: 100%;
+}
